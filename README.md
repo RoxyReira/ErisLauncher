@@ -1,5 +1,7 @@
 # 艾莉丝启动器 (Eris Launcher)
 
+**简体中文** | [English](README.en.md)
+
 一款轻量、便携的《原神》Windows 本地启动器，专注提供**帧率解锁（FPS）**、**视角广角（FOV）**与**零注入实时性能监控悬浮窗**。
 
 > **核心说明**：本启动器内置的解帧与广角核心组件来自 MIT 开源项目 [z3lx/genshin-unlock](https://github.com/z3lx/genshin-unlock)（当前内置 v7.3.0），本仓库仅用于发布成品压缩包与使用说明。
